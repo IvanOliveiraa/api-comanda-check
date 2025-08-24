@@ -1,5 +1,5 @@
 {
-  "name": "03-10---como-criar-uma-api-rest-com-node.js-e-express-em-x-minutos",
+  "name": "API Ponto check",
   "version": "1.0.0",
   "main": "api.js",
   "scripts": {
